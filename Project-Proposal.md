@@ -48,6 +48,8 @@ Connectivity: The ability to stay connected for long periods of time with no lag
 
 **Communication:** Users will be able to communicate with other users within the app. Hoops Finder will be a user driven, social application so the communication by users will be a key factor in ensuring the application works as intended. The communication between the users will be in the way of instant messaging or posting on certain fields/courts when the user will physically be at that court or field.
 
+**Critical Mass:** If Hoops Finder is to be successful in the long term then critical mass needs to be achieved or else the application will not last. It is essential for our app because we will rely on users to post about the courts and whether or not the courts and fields are free as we cannot be out checking all the courts and fields all the time. If no users are updating us on availability then our app won't work and users won't stay on our platform. An incentive program will be there for users to submit whether the courts and fields are available in that they can then claim that court and have others come an challenge them. We are hoping this social aspect will draw users to the app as they will all want to control, claim, or challenge a court. 
+
 
 # Team/ Communications
 
@@ -74,7 +76,7 @@ We will work together using Facebook as our main communication and organizationa
 |Research phase    |Research into app|29/08/2017|Finding our target audiences. Progress presentation| 
 |Research phase    |Research into app|1/09/2017|Finding our target audiences|
 |Requirement Phase |Gathering all necessary equipment|1/09/2017|Acquiring tools needed to build app|
-|Requirement Phase |Starting to create app based off research from research phase|1/09/2017|Acquiring tools needed to build app|
+|Requirement Phase |Starting to create app based off research from research phase|12/09/2017|Acquiring tools needed to build app|
 |Requirement Phase |Gathering all necessary equipment|12/09/2017|Progress presentation|
 |Design Phase      |Designing final product|12/09/2017|UX Testing & UI Testing|
 |Design Phase      |Designing final product|15/09/2017|UX Testing & UI Testing|
@@ -98,7 +100,15 @@ This aspect of the research phase is an important one as it begins to investigat
 
 ## Requirement Phase
 
-The Requirement Phase will entail the group collecting all the research from the research phase and using that to determine what features our app will need and what features users will want to see on the app.
+The Requirement Phase will entail the group collecting all the research from the research phase and using that to determine what features our app will need and what features users will want to see on the app. The requirements are a set of all features of the application that will have been discovered during the research phase and the requirements gathering phase. These requirements will have a description, a function or functions, and priority attached to them so we can understand how important this is to users. While we will have information from the research phase, there should still be more data to collect and we can do it in these ways:
+
+**Surveys**
+
+Surveys are a good and inexpensive way of understanding what users will require. Surveys can be both online and physical and can be targeted towards the users that will be the end users of the application. These surveys will also help us define what kind of end users we will have so we can create survey specific to them. Surveys will also help us understand what users want and don't want within the application that we may not have considered and how big of a priority they are.
+
+**Interviews**
+
+Interviews are similar to surveys but are more personal and intimate and an interviewer can elicit more from a person or group of people if it is a more personal setting. We will focus on the users and the feedback that the users give to us. The interviews can be formal or informal but the interviewer should note all the items of importance that is discovered from the user. Interviews are a good way to receive fairly unbiased and valuable information about whether the application will be effective.
 
 ## Design Phase
 
