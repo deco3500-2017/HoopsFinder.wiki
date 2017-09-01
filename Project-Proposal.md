@@ -1,8 +1,8 @@
-# Introduction
+# 1.0 Introduction
 
 For our project, we chose to delve into the topic of communication. We were asked to think about how social media and web/mobile technologies can be applied in a way that might help people do things differently. So we thought before you begin troubleshooting a problem, you must first define the scope of your problem. We drew a lot of our inspiration from personal experience and backed it up with a number of different research methods. With communities, the first thing you think of is people coming together which makes the social aspect of our platform easy. We wanted to focus on free social sporting communities and how they communicate and organise events/games. We found that there was a large market within individuals who look for small games of pickup basketball. There can be several different complications for an individual when arriving at a court. It can either be too full, no one to play with, no confidence in asking for a game, court is reserved or even playing against someone not on the same skill level as you. Here is a scenario that would fit into this situation. You just got back from work and want to play a quick game of basketball, you head on down to your local court, however, you find out that a group of players have already claimed the court and are more skilful than yourself. What do you do in this situation? Well most people just up and leave and try their luck on another day. To try and help combat this problem we are developing a community based mobile application that will work as a social network to inform users about vacancies of sporting fields, as well as sorting users into skill levels and incorporating a "king of the hill" style game-play. 
 
-# Concept
+# 2.0 Concept
 
 The concept will be developed as a mobile application and/or a web application. The purpose of the application will be to locate and show all nearby sporting fields/events in the users local area. This can be done by using Google Maps API. Many mobile apps have successfully used Google Maps API such as Uber, Pokémon Go, Airbnb etc. It is clearly an extremely useful tool for building a location experience and brings a new dimension to our application.
 
@@ -17,11 +17,11 @@ To appeal to the competitive nature of humans we have come up with a similar sys
 By hopefully developing this community based mobile application it will work as a social network to inform users about vacancies of sporting fields, as well as sorting users into skill levels and incorporating a "king of the hill" style game play that will get more players playing the sports they love freely and more competitively in a fun environment that can be easily found in your local area.
 
 
-## Aims & Audience
+## 2.1 Aims & Audience
 
 The audience for this app is predominantly people who play sports casually or just want to practice and want to find other people to play with. It will have one major focus or main market which would be a user that are like the personas described below. 
 
-## Portfolios
+## 2.2 Portfolios
 [Derek Smith](https://app.xtensio.com/folio/64pf8l22)
 
 [Denzel Washington](https://app.xtensio.com/folio/rbanv7h4)
@@ -29,11 +29,11 @@ The audience for this app is predominantly people who play sports casually or ju
 [Kit Walker](https://app.xtensio.com/folio/3kb4ztnx)
 
 
-## How is it different from other offerings?
+## 2.3 How is it different from other offerings?
 
 The other big apps in this space are: Hoops Map, Infinite Hoops, and RecCheck. We are different from Hoops Maps as they only provide courts for basketball as well as only providing it for courts in the US and Europe. We are different from Infinite Hoops as they have separate apps for different sports and they also only focus on the US courts and fields. RecCheck provides lots of sports and courts and is very much like the app that we are looking to build. They don’t have the competitive "king of the hill" style concept we are looking to incorporate and we believe our app is a lot more sociable because they don’t have the options to add friends within the app. We are aiming to create a location based sports social media app with usable functions that keep the users coming back, a lot of these apps fail because they aren’t interesting enough to gain enough momentum.
 
-## Areas of Social & Mobile Computing it Applies to Inform Concept and Approach
+## 2.4 Areas of Social & Mobile Computing
 
 Hoops Finder incorporates many theoretical aspects of social and mobile computing, these include:
 
@@ -51,7 +51,7 @@ Connectivity: The ability to stay connected for long periods of time with no lag
 **Critical Mass:** If Hoops Finder is to be successful in the long term then critical mass needs to be achieved or else the application will not last. It is essential for our app because we will rely on users to post about the courts and whether or not the courts and fields are free as we cannot be out checking all the courts and fields all the time. If no users are updating us on availability then our app won't work and users won't stay on our platform. An incentive program will be there for users to submit whether the courts and fields are available in that they can then claim that court and have others come an challenge them. We are hoping this social aspect will draw users to the app as they will all want to control, claim, or challenge a court. 
 
 
-# Team/ Communications
+# 3.0 Team/ Communications
 
 We are an extremely likeminded team and get along smoothly, with no personality clashes or an individual who excels in a specific field or skill. Because of this we believe there is no need for a team leader. The team will be managed as a group, but this means that our communication and job delegation needs to be tight. By communication which section needs to be done and in what order, we will be able to pick and choose sections of the project as well as monitoring the rest of the group as we work through one step at a time.  Obviously, having individuals who will be better at doing specific tasks and delegating those tasks to them is ideal, we still believe it is important not to give entire sections to one person as the group can become disjointed and we want our ideas all to meet in the same place. The entire project will be broken down into sections and each section will be broken down into back end, front end, content and design. We will then pick and choose who wants to do want depending on our background and skill in that specific area. By doing this it makes file naming conventions that much easier in GitHub as the project will be filed in the same manner as it is broken down.
 
@@ -66,7 +66,7 @@ We are an extremely likeminded team and get along smoothly, with no personality 
 
 We will work together using Facebook as our main communication and organizational tool. We have already started to use Google Docs to share files with each other but would like to start to use GitHub more to share code and branch out on issues so we can easily see and describe what needs to be built and to check off what has already been implemented. By using GitHub alongside a ZenHub board we can keep track of tasks and delegate jobs amongst each other. Decisions will be made and discussed in team meetings and on Facebook. If there is an incident whereby a team member is performing poorly or a conflict is needed to be addressed there will be an open discussion in a team meeting as to why it has happened and what is the fastest way we can resolve the issue. The main meeting area for the team outside of class will be either at UQ’s St Leo’s resident college where we have access to libraries and study rooms or the Red Room Bar depending on whether we are celebrating the completion of a section or discussing what needs to be done for the project. 
 
-# Plan
+# 4.0 Plan
 |  **Project Phase** |    **Description**  |   **Date**   |             **Notes**              |
 |--------------------|---------------------|--------------|------------------------------------|
 |Group Phase       |Group formation  |1/08/2017 |Coming up with app ideas|
@@ -120,7 +120,7 @@ Once we have a good understanding of the applications functions and how users na
 
 ## Construction Phase
 
-## Resources
+## 5.0 Resources
 
 The resources that plan on using for our project need to be affordable as well as accessible. Our main focus when using these resources is to keep our work professional and looking aesthetically pleasing. If we are using a tool and it won’t let us create a function we won’t scrap the function because the tool won’t do it we will integrate and test that specific function on a different platform.
 
@@ -128,7 +128,7 @@ Gathering data we plan to use google forms, such as when conducting UX and UI te
 
 We plan to use Balsamiq to make Low-fi prototypes and then use it online to do more testing, our Hi-fi prototype and our final product will be done using InVision. This means software such as Photoshop and maybe Adobe fireworks will be used for the hi-fi prototype/final product. Lastly having access to the general public is necessary for user driven testing and design implementation so we will be approaching a wide range people to conduct the testing.
 
-## Tags:
+## 6.0 Tags:
 ` Connectivity, Individuality, Portability, Collaboration, Interactivity`
 
 ## Keywords:
