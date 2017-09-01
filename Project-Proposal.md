@@ -113,18 +113,25 @@ Interviews are similar to surveys but are more personal and intimate and an inte
 ## Design Phase
 
 The design phase will consist of compiling the established requirements we have gain from our research phase and designing an application that will best fit our user. The design phase will be broken down into Wireframes and Low Fidelity User Testing but will all be design using the same Style Guide. This will prepare us for our final high-fidelity prototype.
-It is important to start with a style guide that we can all agree on as a group. Having a style guide in place helps outline the choice of colour, structure and typography we will use thought the project. Having a solid direction as to where the project needs to go means we can start on testing wireframes. These will be very generalised and will help set out the structure and map of the application. They are created to test the behaviour of users before any work on the final project has started.
+It is important to start with a style guide that we can all agree on as a group. Having a style guide in place helps outline the choice of colour, structure and typography we will use thought the project. Having a solid direction as to where the project needs to go means we can start on testing wireframes. These will be very generalised and will help set out the structure and map of the application. They are created to test the behaviour of users before any work on the final project has started. We will observe user interaction with our prototype and take notes on their behavior during this interaction. We will use a video camera to record the interaction if only the users allows it. 
 
 Once we have a good understanding of the applications functions and how users navigate we will start to create low fidelity tests to try and define the main uses of our product. It is important at this stage we get the users to comment on the style and layout of the application, we want it to be fun and easy to use so that users keep coming back. A lot of other products fail because they become too boxy and don’t look appealing, we want users to feel as if they are in a game competing against others to grow their skills but at the same time having a social platform to organise games. 
 
 
+
+
 ## Construction Phase
+
+The construction phase is our final prototyping phase as we will not be releasing a finalized working product. What we do intend to complete is a high fidelity prototype which will look and feel exactly the same as if a finished product would with some working mechanism to it. This can be achieved using a combination of softwares, we will be using Photoshop to construct images and upload them to InVision where we will link the images using the features from InVision. These links will work as buttons taking us from page to page as if it were a full fledged program. Invision is a prototyping web application which can allow for multiple users at the same time to simultaneously view the prototype and make changes to it. 
+
+However before the actual construction of the end product we will need to factor in the data gathered from all our testing done prior to this phase and determine whether our user experience goals are met.If not we will have to get back to the drawing board and re test the new design. Re-iteration or change to a product shouldn't be limited to any phase and should be something which can be added in any step to refocus and meet goals, provided there is enough time to conduct tests and make the changes. 
+
 
 # 5.0 Resources
 
 The resources that plan on using for our project need to be affordable as well as accessible. Our main focus when using these resources is to keep our work professional and looking aesthetically pleasing. If we are using a tool and it won’t let us create a function we won’t scrap the function because the tool won’t do it we will integrate and test that specific function on a different platform.
 
-Gathering data we plan to use google forms, such as when conducting UX and UI testing, google forms will provide an excellent platform to collaborate information gained. Using Ipads we can approach users to do tests or send links to people on social media to get a wider variety of data.
+Gathering data we plan to use google forms, such as when conducting UX and UI testing, google forms will provide an excellent platform to collaborate information gained. Using Ipads we can approach users to do tests or send links to people on social media to get a wider variety of data.We also plan to use a **video camera** during testing to record users behavior so we can utilize it at a later date to implement more effective changes. 
 
 We plan to use Balsamiq to make Low-fi prototypes and then use it online to do more testing, our Hi-fi prototype and our final product will be done using InVision. This means software such as Photoshop and maybe Adobe fireworks will be used for the hi-fi prototype/final product. Lastly having access to the general public is necessary for user driven testing and design implementation so we will be approaching a wide range people to conduct the testing.
 
