@@ -29,11 +29,11 @@ The audience for this app is predominantly people who play sports casually or ju
 [Kit Walker](https://app.xtensio.com/folio/3kb4ztnx)
 
 
-### How is it different from other offerings?
+## How is it different from other offerings?
 
 The other big apps in this space are: Hoops Map, Infinite Hoops, and RecCheck. We are different from Hoops Maps as they only provide courts for basketball as well as only providing it for courts in the US and Europe. We are different from Infinite Hoops as they have separate apps for different sports and they also only focus on the US courts and fields. RecCheck provides lots of sports and courts and is very much like the app that we are looking to build. They don’t have the competitive "king of the hill" style concept we are looking to incorporate and we believe our app is a lot more sociable because they don’t have the options to add friends within the app. We are aiming to create a location based sports social media app with usable functions that keep the users coming back, a lot of these apps fail because they aren’t interesting enough to gain enough momentum.
 
-### Areas of Social & Mobile Computing it Applies to Inform Concept and Approach
+## Areas of Social & Mobile Computing it Applies to Inform Concept and Approach
 
 Hoops Finder incorporates many theoretical aspects of social and mobile computing, these include:
 
