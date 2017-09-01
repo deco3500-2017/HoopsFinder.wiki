@@ -74,6 +74,7 @@ We will work together using Facebook as our main communication and organizationa
 |Research phase    |Research into app|29/08/2017|Finding our target audiences. Progress presentation| 
 |Research phase    |Research into app|1/09/2017|Finding our target audiences|
 |Requirement Phase |Gathering all necessary equipment|1/09/2017|Acquiring tools needed to build app|
+|Requirement Phase |Starting to create app based off research from research phase|1/09/2017|Acquiring tools needed to build app|
 |Requirement Phase |Gathering all necessary equipment|12/09/2017|Progress presentation|
 |Design Phase      |Designing final product|12/09/2017|UX Testing & UI Testing|
 |Design Phase      |Designing final product|15/09/2017|UX Testing & UI Testing|
@@ -96,6 +97,8 @@ This research phase is the preliminary stage of research and will help us to gau
 This aspect of the research phase is an important one as it begins to investigate the methods that our user demographic will apply to our app. It is essential to look at our user's behaviours and needs in this phase as it will give us an insight into what we need to be catering for in the application of our idea. Begun the process of this phase and have created persona's that fit our general marketed demographic, listing their needs, wants and incentives. These persona's are obviously a generalised depiction of our general user base, however, it give us a rough idea of whom we aim to create this app for. We need to follow through with these persona's and do actual infield research to gauge our potential user's true desires. 
 
 ## Requirement Phase
+
+
 
 ## Design Phase
 
