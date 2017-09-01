@@ -87,7 +87,7 @@ We will work together using Facebook as our main communication and organizationa
 |Construction Phase|Building of final product|24/10/2017|working on final product.Progress presentation|
 |Construction Phase|Building of final product|27/10/2017|Final product due by 5pm|    
 
-## Research Phase
+## 4.1 Research Phase
 Before any development continues, we need to research the constraints of our design and its potential implication on users and the industry. An array of research tasks will help to gain insight into what we aim to achieve with this app and will help us to refine our idea. Good research will lead to good and useful ideas catering to both the market's and the user's needs.
 
 **Industry Research**
@@ -110,7 +110,7 @@ Surveys are a good and inexpensive way of understanding what users will require.
 
 Interviews are similar to surveys but are more personal and intimate and an interviewer can elicit more from a person or group of people if it is a more personal setting. We will focus on the users and the feedback that the users give to us. The interviews can be formal or informal but the interviewer should note all the items of importance that is discovered from the user. Interviews are a good way to receive fairly unbiased and valuable information about whether the application will be effective.
 
-## Design Phase
+## 4.2 Design Phase
 
 The design phase will consist of compiling the established requirements we have gain from our research phase and designing an application that will best fit our user. The design phase will be broken down into Wireframes and Low Fidelity User Testing but will all be design using the same Style Guide. This will prepare us for our final high-fidelity prototype.
 It is important to start with a style guide that we can all agree on as a group. Having a style guide in place helps outline the choice of colour, structure and typography we will use thought the project. Having a solid direction as to where the project needs to go means we can start on testing wireframes. These will be very generalised and will help set out the structure and map of the application. They are created to test the behaviour of users before any work on the final project has started. We will observe user interaction with our prototype and take notes on their behavior during this interaction. We will use a video camera to record the interaction if only the users allows it. 
@@ -120,7 +120,7 @@ Once we have a good understanding of the applications functions and how users na
 
 
 
-## Construction Phase
+## 4.3 Construction Phase
 
 The construction phase is our final prototyping phase as we will not be releasing a finalized working product. What we do intend to complete is a high fidelity prototype which will look and feel exactly the same as if a finished product would with some working mechanism to it. This can be achieved using a combination of softwares, we will be using Photoshop to construct images and upload them to InVision where we will link the images using the features from InVision. These links will work as buttons taking us from page to page as if it were a full fledged program. Invision is a prototyping web application which can allow for multiple users at the same time to simultaneously view the prototype and make changes to it. 
 
