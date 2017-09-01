@@ -99,6 +99,11 @@ This aspect of the research phase is an important one as it begins to investigat
 
 ## Design Phase
 
+The design phase will consist of compiling the established requirements we have gain from our research phase and designing an application that will best fit our user. The design phase will be broken down into Wireframes and Low Fidelity User Testing but will all be design using the same Style Guide. This will prepare us for our final high-fidelity prototype.
+It is important to start with a style guide that we can all agree on as a group. Having a style guide in place helps outline the choice of colour, structure and typography we will use thought the project. Having a solid direction as to where the project needs to go means we can start on testing wireframes. These will be very generalised and will help set out the structure and map of the application. They are created to test the behaviour of users before any work on the final project has started. 
+Once we have a good understanding of the applications functions and how users navigate we will start to create low fidelity tests to try and define the main uses of our product. It is important at this stage we get the users to comment on the style and layout of the application, we want it to be fun and easy to use so that users keep coming back. A lot of other products fail because they become too boxy and don’t look appealing, we want users to feel as if they are in a game competing against others to grow their skills but at the same time having a social platform to organise games. 
+
+
 ## Construction Phase
 
 ## Resources
