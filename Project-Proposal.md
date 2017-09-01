@@ -65,6 +65,7 @@ We are an extremely likeminded team and get along smoothly, with no personality 
 We will work together using Facebook as our main communication and organizational tool. We have already started to use Google Docs to share files with each other but would like to start to use GitHub more to share code and branch out on issues so we can easily see and describe what needs to be built and to check off what has already been implemented. By using GitHub alongside a ZenHub board we can keep track of tasks and delegate jobs amongst each other. Decisions will be made and discussed in team meetings and on Facebook. If there is an incident whereby a team member is performing poorly or a conflict is needed to be addressed there will be an open discussion in a team meeting as to why it has happened and what is the fastest way we can resolve the issue. The main meeting area for the team outside of class will be either at UQ’s St Leo’s resident college where we have access to libraries and study rooms or the Red Room Bar depending on whether we are celebrating the completion of a section or discussing what needs to be done for the project. 
 
 # Plan
+**Milestones**
 |  **Project Phase** |    **Description**  |   **Date**   |             **Notes**              |
 |--------------------|---------------------|--------------|------------------------------------|
 |Group Phase       |Group formation  |1/08/2017 |Coming up with app ideas|
@@ -78,10 +79,10 @@ We will work together using Facebook as our main communication and organizationa
 |Design Phase      |Designing final product|12/09/2017|UX Testing & UI Testing|
 |Design Phase      |Designing final product|15/09/2017|UX Testing & UI Testing|
 |Design Phase      |Designing final product|26/09/2017|Low-Fi Prototype. Progress presentation|
-|Design Phase      |Designing final product|5/10/2017|Re-adjustment of final product if needed|
-|Construction Phase|Building of final product|5/10/2017|Using Invision to make final product|
-|Construction Phase|Building of final product|10/10/2017|Progress presentation|
-|Construction Phase|Building of final product|24/10/2017|Progress presentation|
+|Design Phase      |Designing final product|5/10/2017|Prototype testing and re-adjustment if needed|
+|Construction Phase|Building of final product|5/10/2017|Using Invision and photoshop to make final product|
+|Construction Phase|Building of final product|10/10/2017|working on final product.Progress presentation|
+|Construction Phase|Building of final product|24/10/2017|working on final product.Progress presentation|
 |Construction Phase|Building of final product|27/10/2017|Final product due by 5pm|         
 
 # Resources
