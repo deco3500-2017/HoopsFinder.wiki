@@ -87,7 +87,7 @@ We will work together using Facebook as our main communication and organizationa
 |Construction Phase|Building of final product|24/10/2017|working on final product.Progress presentation|
 |Construction Phase|Building of final product|27/10/2017|Final product due by 5pm|    
 
-### Research Phase
+## Research Phase
 Before any development continues, we need to research the constraints of our design and its potential implication on users and the industry. An array of research tasks will help to gain insight into what we aim to achieve with this app and will help us to refine our idea. Good research will lead to good and useful ideas catering to both the market's and the user's needs.
 
 **Industry Research**
@@ -98,7 +98,7 @@ This research phase is the preliminary stage of research and will help us to gau
 
 This aspect of the research phase is an important one as it begins to investigate the methods that our user demographic will apply to our app. It is essential to look at our user's behaviours and needs in this phase as it will give us an insight into what we need to be catering for in the application of our idea. Begun the process of this phase and have created persona's that fit our general marketed demographic, listing their needs, wants and incentives. These persona's are obviously a generalised depiction of our general user base, however, it give us a rough idea of whom we aim to create this app for. We need to follow through with these persona's and do actual infield research to gauge our potential user's true desires. 
 
-### Requirement Phase
+## Requirement Phase
 
 The Requirement Phase will entail the group collecting all the research from the research phase and using that to determine what features our app will need and what features users will want to see on the app. The requirements are a set of all features of the application that will have been discovered during the research phase and the requirements gathering phase. These requirements will have a description, a function or functions, and priority attached to them so we can understand how important this is to users. While we will have information from the research phase, there should still be more data to collect and we can do it in these ways:
 
@@ -110,7 +110,7 @@ Surveys are a good and inexpensive way of understanding what users will require.
 
 Interviews are similar to surveys but are more personal and intimate and an interviewer can elicit more from a person or group of people if it is a more personal setting. We will focus on the users and the feedback that the users give to us. The interviews can be formal or informal but the interviewer should note all the items of importance that is discovered from the user. Interviews are a good way to receive fairly unbiased and valuable information about whether the application will be effective.
 
-### Design Phase
+## Design Phase
 
 The design phase will consist of compiling the established requirements we have gain from our research phase and designing an application that will best fit our user. The design phase will be broken down into Wireframes and Low Fidelity User Testing but will all be design using the same Style Guide. This will prepare us for our final high-fidelity prototype.
 It is important to start with a style guide that we can all agree on as a group. Having a style guide in place helps outline the choice of colour, structure and typography we will use thought the project. Having a solid direction as to where the project needs to go means we can start on testing wireframes. These will be very generalised and will help set out the structure and map of the application. They are created to test the behaviour of users before any work on the final project has started.
@@ -118,7 +118,7 @@ It is important to start with a style guide that we can all agree on as a group.
 Once we have a good understanding of the applications functions and how users navigate we will start to create low fidelity tests to try and define the main uses of our product. It is important at this stage we get the users to comment on the style and layout of the application, we want it to be fun and easy to use so that users keep coming back. A lot of other products fail because they become too boxy and don’t look appealing, we want users to feel as if they are in a game competing against others to grow their skills but at the same time having a social platform to organise games. 
 
 
-### Construction Phase
+## Construction Phase
 
 # 5.0 Resources
 
