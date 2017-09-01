@@ -67,11 +67,23 @@ We will work together using Facebook as our main communication and organizationa
 # Plan
 |  Project Phase |    Description  |   Date   |             Notes              |
 |----------------|-----------------|----------|--------------------------------|
-|Group Phase     |Group formation  |1/08/2017 |Coming up with app ideas|
-|Group Phase     |Group formation  |8/08/2017 |Comparing ideas|
-|Group Phase     |Group formation  |15/08/2017|Grouping ideas/ formulating team|
-|Research phase  |Research into app|15/08/2017|Finding our target audiences|
-               
+| Group Phase       |Group formation  | 1/08/2017 |Coming up with app ideas|
+| Group Phase       |Group formation  | 8/08/2017 |Comparing ideas|
+| Group Phase       |Group formation  | 15/08/2017|Grouping ideas/ formulating team|
+| Research phase    |Research into app| 15/08/2017|Finding our target audiences|
+| Research phase    |Research into app| 29/08/2017|Exploring and finalising our scope.| 
+|                   |                 |           |Progress presentation |
+| Research phase    |Research into app| 1/09/2017|
+| Requirement Phase |Gathering all necessary equipment| 1/09/2017|
+| Requirement Phase |Gathering all necessary equipment| 12/09/2017|
+| Design Phase      |Designing final product| 12/09/2017|
+| Design Phase      |Designing final product| 15/09/2017|
+| Design Phase      |Designing final product| 26/09/2017|
+| Design Phase      |Designing final product| 5/10/2017|
+| Construction Phase|Building of final product| 5/10/2017|
+| Construction Phase|Building of final product| 10/10/2017|
+| Construction Phase|Building of final product| 24/10/2017|
+| Construction Phase|Building of final product| 27/10/2017|         
 
 
 ## Tags:
