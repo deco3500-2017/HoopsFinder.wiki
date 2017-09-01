@@ -55,7 +55,7 @@ We are an extremely likeminded team and get along smoothly, with no personality 
 
 **Max Ellis –** Studies Multi Media Design, has previously struggled with hardcoding subjects that involve Java but dominates in the content and design fields. Max loves partying and spending long nights doing assignments. He responds quickly to messages and is good at splitting workloads and organising tasks so that in the end the assignment looks professional. 
 
-**Georges Burt -**
+**Georges Burt -** Studies a dual Bachelor of Information Technology and Bachelor of Arts and is majoring in Software Design and Economics. Georges currently likes to focus more on the programming side of his degrees and is currently more proficient in Java, HTML and CSS. He has a lot of other commitments, however, he aims to put in as much time as possible into focusing on his studies. He aims to finish his delegated work as quickly as possible in order to get it out of the way so then he can start focusing on his other studies. However, he is always ready to take up more work if it is required of him.
 
 **Nikhil Ranjan -** Studies BinfTech and has prior experience in web design, web development and some experience with databases or back end. Nikhil brings a strong design focus to the team and advocates for a strong emphasis on user driven testing and development. He is a bit pressed for time usually due to uni and other responsibilities but replies to messages within the hour and completes his work on time. He offers a helping hand when people need it and wants to achieve the best marks possible for DECO3500.
 
