@@ -84,6 +84,8 @@ We will work together using Facebook as our main communication and organizationa
 |Construction Phase|Building of final product|24/10/2017|Progress presentation|
 |Construction Phase|Building of final product|27/10/2017|Final product due by 5pm|         
 
+# Resources
+
 
 ## Tags:
 ` Connectivity, Individuality, Portability, Collaboration, Interactivity`
