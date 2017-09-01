@@ -85,8 +85,9 @@ We will work together using Facebook as our main communication and organizationa
 |Construction Phase|Building of final product|27/10/2017|Final product due by 5pm|         
 
 # Resources
+We plan to use every available technology we can afford and have access to, to work on our project, this will keep our work professional and aesthetically pleasing. For starters we have been using google docs to simultaneously work on the project, this way we can critique and help each other out without being next to each other.To gather any sort of data we plan to use google forms, such as when conducting UX and UI testing, **google forms** will provide an excellent platform. Using **Ipads** we can approach users to do tests or send links to people on social media to get a wider variety of data. 
 
-
+We plan to use **Balsamiq** to make Low-fi prototypes and then use it online to do more testing, our Hi-fi prototype and our final product will be done using **InVision**. So software such as **Photoshop** and maybe **Adobe fireworks** will be used for the hi-fi prototype/final product. Lastly having access to the general public is necessary for user driven testing and design implementation so we will be approaching a wide range people to conduct the testing. 
 ## Tags:
 ` Connectivity, Individuality, Portability, Collaboration, Interactivity`
 
