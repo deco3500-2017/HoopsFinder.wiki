@@ -88,9 +88,11 @@ We will work together using Facebook as our main communication and organizationa
 Before any development continues, we need to research the constraints of our design and its potential implication on users and the industry. An array of research tasks will help to gain insight into what we aim to achieve with this app and will help us to refine our idea. Good research will lead to good and useful ideas catering to both the market's and the user's needs.
 
 **Industry Research**
+
 This research phase is the preliminary stage of research and will help us to gauge an insight into what the industry is currently demanding. It will give us an insight into the industry in which _Hoops Finder_ will aim to enter into. We have already done this phase of the research and have seen what our competitors have to offer. We will be using this research to alter our design in order to increase our concepts competitiveness in the industry.
 
 **User Research**
+
 This aspect of the research phase is an important one as it begins to investigate the methods that our user demographic will apply to our app. It is essential to look at our user's behaviours and needs in this phase as it will give us an insight into what we need to be catering for in the application of our idea. Begun the process of this phase and have created persona's that fit our general marketed demographic, listing their needs, wants and incentives. These persona's are obviously a generalised depiction of our general user base, however, it give us a rough idea of whom we aim to create this app for. We need to follow through with these persona's and do actual infield research to gauge our potential user's true desires. 
 
 ## Requirement Phase
