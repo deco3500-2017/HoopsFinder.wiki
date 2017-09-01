@@ -104,7 +104,9 @@ This aspect of the research phase is an important one as it begins to investigat
 ## Resources
 
 The resources that plan on using for our project need to be affordable as well as accessible. Our main focus when using these resources is to keep our work professional and looking aesthetically pleasing. If we are using a tool and it won’t let us create a function we won’t scrap the function because the tool won’t do it we will integrate and test that specific function on a different platform.
+
 Gathering data we plan to use google forms, such as when conducting UX and UI testing, google forms will provide an excellent platform to collaborate information gained. Using Ipads we can approach users to do tests or send links to people on social media to get a wider variety of data.
+
 We plan to use Balsamiq to make Low-fi prototypes and then use it online to do more testing, our Hi-fi prototype and our final product will be done using InVision. This means software such as Photoshop and maybe Adobe fireworks will be used for the hi-fi prototype/final product. Lastly having access to the general public is necessary for user driven testing and design implementation so we will be approaching a wide range people to conduct the testing.
 
 ## Tags:
