@@ -53,7 +53,7 @@ We are an extremely likeminded team and get along smoothly, with no personality 
 
 **Georges Burt -**
 
-**Nikhil Ranjan -**
+**Nikhil Ranjan -** Studies BinfTech and has prior experience in web design, web development and some experience with databases or back end. Nikhil brings a strong design focus to the team and advocates for a strong emphasis on user driven testing and development. He is a bit pressed for time usually due to uni and other responsibilities but replies to messages within the hour and completes his work on time. He offers a helping hand when people need it and wants to achieve the best marks possible for DECO3500.
 
 **Ciaran Lawson -**
 
