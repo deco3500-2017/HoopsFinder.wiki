@@ -66,7 +66,7 @@ We will work together using Facebook as our main communication and organizationa
 
 # Plan
 
-![](http://imgur.com/a/0DOcq)
+![](<blockquote class="imgur-embed-pub" lang="en" data-id="a/0DOcq"><a href="//imgur.com/0DOcq"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
 
 ## Tags:
 ` Connectivity, Individuality, Portability, Collaboration, Interactivity`
