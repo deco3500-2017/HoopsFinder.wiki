@@ -30,13 +30,36 @@ Our solution to these problems is to create a platform that gives users the info
 
 # Process:
 
-Links to all the issues created with a sentence or two about each issue
+## Main Functions
+Google Maps API Screen (https://github.com/deco3500-2017/HoopsFinder/issues/1)  
+Player Profiles (https://github.com/deco3500-2017/HoopsFinder/issues/2)  
+Arena Page (https://github.com/deco3500-2017/HoopsFinder/issues/3)  
+Pre-Game Lobby screen (https://github.com/deco3500-2017/HoopsFinder/issues/5)  
+
+## Users
+Defining User Base (https://github.com/deco3500-2017/HoopsFinder/issues/8)
 
 # Responsibilities:
 
-Ciaran - 
-Max - 
-Nikhil -
-Georges -
-
+## Ciaran
+* Creating and iterating Maps API Screen
+* User testing maps API screen
+* Section 2 of Project Proposal
+* Creating Brochure for Showcase
+* User testing of final prototype
+## Max
+* Creating and iterating Pre-Game Lobby Screen
+* User testing Pre-Game Lobby Screen
+* Section 1 and 5 of Project Proposal
+* Creating poster for showcase
+* Putting together final prototype
+## Nikhil
+* Creating and iterating Player Profiles
+* User testing Player Profile
+* Section 4 of Project Proposal
+## Georges
+* Creating and iterating Arena/Court Page
+* User testing Arena/Court Page
+* Section 3 of Project Proposal
+* Creating poster for showcase
 
