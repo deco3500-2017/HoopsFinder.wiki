@@ -31,13 +31,28 @@ Our solution to these problems is to create a platform that gives users the info
 # Process:
 
 ## Main Functions
-Google Maps API Screen (https://github.com/deco3500-2017/HoopsFinder/issues/1)  
-Player Profiles (https://github.com/deco3500-2017/HoopsFinder/issues/2)  
-Arena Page (https://github.com/deco3500-2017/HoopsFinder/issues/3)  
-Pre-Game Lobby screen (https://github.com/deco3500-2017/HoopsFinder/issues/5)  
+### Google Maps API Screen (https://github.com/deco3500-2017/HoopsFinder/issues/1)  
+After the first round of user testing done on the Maps API, it was clear that users did not think the icons were clear enough so we set about to make them clearer. One suggestion we had was to change the jersey colour on the icons to represent games happening at the moment, games happening within an hour, and games happening within 10 hours. These were the icons we came up with:  
+https://github.com/deco3500-2017/HoopsFinder/blob/master/bball%20jersey%20red.jpg  
+https://github.com/deco3500-2017/HoopsFinder/blob/master/bball%20jersey%20orange.jpg  
+https://github.com/deco3500-2017/HoopsFinder/blob/master/bball%20jersey%20green.jpg 
+![](https://github.com/deco3500-2017/HoopsFinder/blob/master/bball%20jersey%20green.jpg)  
+After subsequent user testing, we discovered that while these icons were better, the users still weren't entirely happy with the icons. So we changed the icons again, this time based on a suggestion that we just use the balls of the sport and add a coloured ring around them to signify the starting times of games. These are the icons that we designed:  
+https://github.com/deco3500-2017/HoopsFinder/blob/master/basketball-available.png  
+https://github.com/deco3500-2017/HoopsFinder/blob/master/basketball-game-on.png  
+https://github.com/deco3500-2017/HoopsFinder/blob/master/basketball-soon.png  
+![](https://github.com/deco3500-2017/HoopsFinder/blob/master/basketball-available.png)  
+After another round of user testing with these new icons, we found that users found these icons much more pleasing and easier to read. Based off user feedback we also added a legend on the corner of the map (only visible on Invision) with what the colours represented. We ended up with green representing a game happening within 10 hours/arena available, yellow as a game happening soon, and red as a game that is currently in progress. We chose these colours to represent these items based on user feedback that they thought green would mean available and red would mean unavailable.
+
+### Player Profiles (https://github.com/deco3500-2017/HoopsFinder/issues/2)  
+(Add photos and little blurb about the decisions we made here)  
+### Arena Page (https://github.com/deco3500-2017/HoopsFinder/issues/3)  
+(Add photos and little blurb about the decisions we made here)  
+### Pre-Game Lobby screen (https://github.com/deco3500-2017/HoopsFinder/issues/5)  
+(Add photos and little blurb about the decisions we made here)  
 
 ## Users
-Defining User Base (https://github.com/deco3500-2017/HoopsFinder/issues/8)
+### Defining User Base (https://github.com/deco3500-2017/HoopsFinder/issues/8)
 
 # Responsibilities:
 
