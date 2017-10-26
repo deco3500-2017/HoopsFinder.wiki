@@ -53,6 +53,7 @@ After another round of user testing with these new icons, we found that users fo
 
 ## Users
 ### Defining User Base (https://github.com/deco3500-2017/HoopsFinder/issues/8)
+Our user base was initially going to be very broad but soon realised this application would be targeted at a younger crowd and at people who were more inclined to play sports already. Our final target audience was the young sporting community after some more specific user research. This was because younger people were generally more open to the idea of using an application to go out and find social activities and lots of young people were juggling things like uni, work, and other commitments and were the most time constrained. 
 
 # Responsibilities:
 
