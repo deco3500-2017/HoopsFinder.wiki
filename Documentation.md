@@ -1,18 +1,18 @@
 # Promotional Material:
 
-Poster (Link)
-Brochure (Link)
-Basketball Hoop (Photo)
+Poster (Link)  
+Brochure (Link)  
+Basketball Hoop (Photo)  
 
 # Link to Prototype:
 
 Main Prototype: https://invis.io/V4E4FTLFJ  
-Maps API: syren1.github.io
+Maps API: https://syren1.github.io/
 
 ## How to use it:
 
-Can access maps API from invision by clicking on the edges of the map
-Can access court pages and schedule from Maps API
+Can access maps API from invision by clicking on the edges of the map  
+Can access court pages and schedule from Maps API  
 
 # Summary: 
 
