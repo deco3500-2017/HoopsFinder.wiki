@@ -1,8 +1,8 @@
 # Promotional Material:
 
-Poster (Link)  
+Poster (https://github.com/deco3500-2017/HoopsFinder/wiki/Conference-Poster)  
 Brochure (Link)  
-Basketball Hoop (Photo)  
+Basketball Hoop (![](https://github.com/deco3500-2017/HoopsFinder/blob/master/22850511_1623040364419481_1502682449_o.jpg))  
 
 # Link to Prototype:
 
