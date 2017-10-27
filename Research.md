@@ -14,7 +14,9 @@ This could be due to the fact of user tester base being so tiny for the player p
 
 Other features such as the king of the court was well received and it again ads a competitive edge to the app, generally in the sporting arena screens the main issue were the design style choices. With the maps api screen users found it hard to distinguish an already started game to one which would be starting soon, users weren't too happy with the icons either and appropriate changes took place. Over all the user testing surprised us in many areas while there were many expected results too, something that we definitely could have improved on however would have been the amount of testers we conducted. Having a larger tester base would have provided better data to work with. 
 
-Use Context
+**Use Context**
+***
+
 The general gist of this app is to find pick up sports around an individual and quickly and seamlessly be able to join it. Any human being who is interested in joining sports and being fit can simply make an account on the app and browse the map to find local parks with games happening in them.
 
 
