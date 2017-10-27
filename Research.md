@@ -19,7 +19,7 @@ Other features such as the king of the court was well received and it again ads 
 **Use Context**
 ***
 
-The general gist of this app is to find pick up sports around an individual and quickly and seamlessly be able to join it. Any human being who is interested in joining sports and being fit can simply make an account on the app and browse the map to find local parks with games happening in them.
+The general gist of this app is to find pick up sports around an individual and quickly and seamlessly be able to join it. Any human being who is interested in joining sports and being fit can simply make an account on the app and browse the map to find local parks with games happening in them then be able to join that match if there is space or create one of their own by reserving a time slot.
 
 
 
