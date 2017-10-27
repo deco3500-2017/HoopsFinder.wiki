@@ -22,3 +22,12 @@ Other features such as the king of the court was well received and it again ads 
 
 A person who wants to find a game of sport will first open the application on their phone. The user will then log in and be taken to the maps screen. A user will select a game of basketball happening soon (if they want to play basketball) and find out the details of the game. These details will include the court information page, which has the court rating and court description. And the court schedule page which will include all the games that are scheduled to happen on that court that day. The user will then join a game that they want to play at the time they want to play. An hour before the game starts they will get a push notification letting them know the game is starting soon and they should ready up. The user will enter the app and ready up and when all players are ready the game will start. While the game happens nothing happens in the app other than the circle around the icon turns green to indicate that a game is happening now. When the game finishes the users will all input the score of the game and the winners of the game. If a user broke the rules or is lying about the score the rest of the users can report him/her and they will be banned by the application if they are found to be cheating. A user can then rate the court they played on and add the users they played with as friends. The user can then close the application until they want to use it again.
 
+**References**
+***
+
+
+Jung, Y. (2017). Community-Based Localized Disaster Response through Temporary Social Overlay Networks. Mobile Networks and Applications.
+
+McCoy, S. (2017). A better way to organize pickup sports. [online] Stewart McCoy's Product Design Portfolio. Available at: http://stewartmccoy.com/a-better-way-to-organize-pickup-sports/ [Accessed 27 Oct. 2017].
+
+Vastardis, N. and Kun Yang (2013). Mobile Social Networks: Architectures, Social Properties, and Key Research Challenges. IEEE Communications Surveys & Tutorials, 15(3), pp.1355-1371.
