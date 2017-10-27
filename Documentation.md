@@ -47,7 +47,7 @@ After another round of user testing with these new icons, we found that users fo
 
 ### Player Profiles (https://github.com/deco3500-2017/HoopsFinder/issues/2)  
 
-Before:
+After the first round of user testing on the profile pages, we discovered that our profile pages were too complex and didn't fit the overall design of the application. Suggestions we were getting were to make the screens more app intuitive, to utilise the finger scrolling interactivity on a phone, to add more features and to refine the overall design. Below are the initial iterations of these screens:
 
 <img width="250" src="https://user-images.githubusercontent.com/20631095/31661776-449a44de-b37f-11e7-8eea-e59f87aca9fc.JPG">
 <img width="250" src="https://user-images.githubusercontent.com/20631095/31661783-4d5b9f8c-b37f-11e7-9dbd-4a4cde739f73.JPG">
@@ -57,8 +57,8 @@ After:
 
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22906493_703450973198212_1428191795_o.png?oh=f97a4398b9225d591eed94ddecf9cb6d&oe=59F58D70">
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22879252_703450969864879_1808046218_o.png?oh=8e4ff0a746a2ecf64a3169df088b266c&oe=59F57C58">
- 
-After the first round of user testing on the profile pages, we discovered that our profile pages were too complex and didn't fit the overall design of the application. As such we changed the page to more suit the application and suit a mobile devices as our first iteration wasn't very easy to read on a small device. We also added an achievements section to our profile page as we wanted users to see what they had accomplished (e.g. king of the court 3 times, played 50 games, etc...)
+
+The changes we made followed our user feedback, as such we changed the page to more suit the application design and make it more suitable for a mobile device as our initial iteration wasn't optimised for small devices. We also added an achievements section to our profile page as we wanted users to see what they had accomplished (e.g. king of the court 3 times, played 50 games, etc...)
 
 ### Arena and Event Scheduling Screens (https://github.com/deco3500-2017/HoopsFinder/issues/3)
   
