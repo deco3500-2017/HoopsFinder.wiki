@@ -53,7 +53,7 @@ After the first round of user testing on the profile pages, we discovered that o
 <img width="250" src="https://user-images.githubusercontent.com/20631095/31661783-4d5b9f8c-b37f-11e7-9dbd-4a4cde739f73.JPG">
 <img width="250" src="https://user-images.githubusercontent.com/20631095/31661791-530b6868-b37f-11e7-9888-bafe57841bf0.JPG">
 
-After:
+Images after the above user recommendations:
 
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22906493_703450973198212_1428191795_o.png?oh=f97a4398b9225d591eed94ddecf9cb6d&oe=59F58D70">
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22879252_703450969864879_1808046218_o.png?oh=8e4ff0a746a2ecf64a3169df088b266c&oe=59F57C58">
@@ -79,15 +79,15 @@ The changes made to these screens were to make them scrollable, allowing more in
 
 ### Pre-Game Lobby Screen (https://github.com/deco3500-2017/HoopsFinder/issues/5)  
 
-Before:
+Our Pre-Game Lobby Screen was similar to our player profiles in that the first iteration wasn't mobile friendly and didn't suit our theme. Another criticism we received on this design was that the background was too bold and made for an cluttered and awkward viewing experience. Other than that users found the design to be both simple and intuitive, which was the goal. Below are the initial iterations of these screens
 
 <img width="250" src="https://user-images.githubusercontent.com/20804673/31068323-d40ac648-a79a-11e7-934d-96580d5a3b9f.png">
 
-After:
+Images after the above user recommendations: 
 
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22906271_703452389864737_430179988_o.png?oh=374d7de489c020ff0cd91e3c8d22421a&oe=59F59C88">
 
-Our Pre-Game Lobby Screen was similar to our player profiles in that the first iteration wasn't mobile friendly and didn't suit our theme. After user testing we decided to go with the screen above. It was far easier to read on mobile and was a lot easier to understand. These changes were made due to users requesting "ready up" functions and also having the ability to message the group before or after the game had been played.
+The final iteration was made easier to read on mobile devices and as a result was a lot easier to understand. We also removed the image background and changed it to a grey background, which follows the rest of the prototypes design theme. We also also added more functionality to this iteration, adding a "ready up" and messaging functionality as users felt it was integral to the overall usability of the app. 
 
 ## Users
 ### Defining User Base (https://github.com/deco3500-2017/HoopsFinder/issues/8)
