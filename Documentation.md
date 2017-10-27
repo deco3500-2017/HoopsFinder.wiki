@@ -58,6 +58,8 @@ After:
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22906493_703450973198212_1428191795_o.png?oh=f97a4398b9225d591eed94ddecf9cb6d&oe=59F58D70">
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22879252_703450969864879_1808046218_o.png?oh=8e4ff0a746a2ecf64a3169df088b266c&oe=59F57C58">
  
+After the first round of user testing on the profile pages, we discovered that our profile pages were too complex and didn't fit the overall design of the application. As such we changed the page to more suit the application and suit a mobile devices as our first iteration wasn't very easy to read on a small device. We also added an achievements section to our profile page as we wanted users to see what they had accomplished (e.g. king of the court 3 times, played 50 games, etc...)
+
 ### Arena and Event Scheduling Screens (https://github.com/deco3500-2017/HoopsFinder/issues/3)
   
 After the first round of user testing on the arena and event scheduling screens, it was clear that users wished for there to be a general change to the theme and layout of these screens are they found the overall layout and colouring scheme to be a little chaotic and uninformative. One suggestion was to make the screens longer and scrollable so that more information could be put onto both the arena and event scheduling screens. Below are the initial iterations of these screens:
@@ -85,6 +87,7 @@ After:
 
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22906271_703452389864737_430179988_o.png?oh=374d7de489c020ff0cd91e3c8d22421a&oe=59F59C88">
 
+Our Pre-Game Lobby Screen was similar to our player profiles in that the first iteration wasn't mobile friendly and didn't suit our theme. After user testing we decided to go with the screen above. It was far easier to read on mobile and was a lot easier to understand. These changes were made due to users requesting "ready up" functions and also having the ability to message the group before or after the game had been played.
 
 ## Users
 ### Defining User Base (https://github.com/deco3500-2017/HoopsFinder/issues/8)
