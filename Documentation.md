@@ -60,8 +60,8 @@ Images after the above user recommendations:
 
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22851244_703437403199569_1789537295_o.png?oh=f7420b5d4c9b93166ebfab081b676a79&oe=59F5AB97">
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22883782_703437399866236_1809307228_o.png?oh=e09cdd6818ed248d3bab593c5e19cb65&oe=59F4D169">
-<img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22882295_703437396532903_466400729_o.png?oh=54951efa031ad15eaf56e34177d65883&oe=59F4BA67">
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22882421_703437386532904_1483477931_o.png?oh=375acf6e23416a9c97cf23ac37aec94d&oe=59F477E1">
+<img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22882295_703437396532903_466400729_o.png?oh=54951efa031ad15eaf56e34177d65883&oe=59F4BA67">
 
 The changes made to these screens were to make them scrollable, allowing more information to be displayed on the screens. We also made the scheduling screens more informative and intuitive by incorporating this new functional design. We also added a review section to the arena screens so that users could provide a detailed review of the arena without allowing the description to potentially be negatively altered. In future, the goal would be for this aspect to be curated by administrators before being accepted as the new arena description. 
 
