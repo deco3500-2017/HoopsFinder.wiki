@@ -1,6 +1,6 @@
 # Introduction
 
-We as individuals decided to focus on the topic of active communities and banded together on the likeness of our initial ideas and established a group. With the basic concept being that, if you are a basketball player and want to find a quick and casual game of ‘pickup’, where do you go to find out where people are playing? Pickup basketball is when someone goes to a court and ‘picks up’ a casual game with players already there. (This is usually played 3 on 3) . 
+We decided to focus on the topic of active communities and formed a group together on the likeness of our initial ideas. With the initial basic concept focusing on casual 'pickup' sports and how to make it more informative and simple to get into. Pickup sports is the concept of playing an impromptu, casual game of a sport, more often than not, only inviting friends over to play due to it's casual nature and general difficulty in trying to organise a game with strangers.  
 
 # Research 
 
