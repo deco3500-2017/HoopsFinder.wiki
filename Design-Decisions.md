@@ -9,3 +9,4 @@ The design was set with a black background, this was to draw the focus to the li
 
 ### Screenshots
 Please see the documentation page for all the screenshots of the designs and for all design rationale that occurred throughout the project.
+Link to the documentation is here: https://github.com/deco3500-2017/HoopsFinder/wiki/Documentation
