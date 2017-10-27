@@ -31,7 +31,8 @@ Our solution to these problems is to create a platform that gives users the info
 # Process:
 
 ## Main Functions
-### Google Maps API Screen (https://github.com/deco3500-2017/HoopsFinder/issues/1)  
+### Google Maps API Screen (https://github.com/deco3500-2017/HoopsFinder/issues/1)
+  
 After the first round of user testing done on the Maps API, it was clear that users did not think the icons were clear enough so we set about to make them clearer. One suggestion we had was to change the jersey colour on the icons to represent games happening at the moment, games happening within an hour, and games happening within 10 hours. These were the icons we came up with:  
 https://github.com/deco3500-2017/HoopsFinder/blob/master/bball%20jersey%20red.jpg  
 https://github.com/deco3500-2017/HoopsFinder/blob/master/bball%20jersey%20orange.jpg  
@@ -45,15 +46,17 @@ https://github.com/deco3500-2017/HoopsFinder/blob/master/basketball-soon.png
 After another round of user testing with these new icons, we found that users found these icons much more pleasing and easier to read. Based off user feedback we also added a legend on the corner of the map (only visible on Invision) with what the colours represented. We ended up with green representing a game happening within 10 hours/arena available, yellow as a game happening soon, and red as a game that is currently in progress. We chose these colours to represent these items based on user feedback that they thought green would mean available and red would mean unavailable.
 
 ### Player Profiles (https://github.com/deco3500-2017/HoopsFinder/issues/2)  
-(Add photos and little blurb about the decisions we made here)  
-### Arena and Event Scheduling Screens (https://github.com/deco3500-2017/HoopsFinder/issues/3)  
+(Add photos and little blurb about the decisions we made here) 
+ 
+### Arena and Event Scheduling Screens (https://github.com/deco3500-2017/HoopsFinder/issues/3)
+  
 After the first round of user testing on the arena and event scheduling screens, it was clear that users wished for there to be a general change to the theme and layout of these screens are they found the overall layout and colouring scheme to be a little chaotic and uninformative. One suggestion was to make the screens longer and scrollable so that more information could be put onto both the arena and event scheduling screens. Below are the initial iterations of these screens:
 
 <img width="320" alt="screen shot 2017-10-17 at 12 37 12 pm" src="https://user-images.githubusercontent.com/20962517/31644162-fe8c2238-b337-11e7-8483-384540f8f434.png">
 <img width="320" alt="screen shot 2017-10-17 at 11 34 48 am" src="https://user-images.githubusercontent.com/20962517/31642647-55a71b80-b32f-11e7-87dd-693d2a3982f9.png">
 <img width="320" alt="screen shot 2017-10-17 at 11 36 39 am" src="https://user-images.githubusercontent.com/20962517/31644125-c4a60124-b337-11e7-8053-68bd320033bd.png">
 
-
+So 
 
 ### Pre-Game Lobby Screen (https://github.com/deco3500-2017/HoopsFinder/issues/5)  
 (Add photos and little blurb about the decisions we made here)  
