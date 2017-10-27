@@ -87,7 +87,7 @@ Images after the above user recommendations:
 
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22906271_703452389864737_430179988_o.png?oh=374d7de489c020ff0cd91e3c8d22421a&oe=59F59C88">
 
-The final iteration was made easier to read on mobile devices and as a result was a lot easier to understand. We also removed the image background and changed it to a grey background, which follows the rest of the prototypes design theme. We also also added more functionality to this iteration, adding a "ready up" and messaging functionality as users felt it was integral to the overall usability of the app. 
+The final iteration was made easier to read on mobile devices and as a result was a lot easier to understand. We also removed the image background and changed it to a grey background, which follows the rest of the prototypes design theme. We also also added more functionality to this iteration, adding a "ready up" indicator to users nameplates and also messaging capabilities as users felt that both were integral to the apps overall functionality. 
 
 ## Users
 ### Defining User Base (https://github.com/deco3500-2017/HoopsFinder/issues/8)
