@@ -56,7 +56,7 @@ After the first round of user testing on the arena and event scheduling screens,
 <img width="250" src="https://user-images.githubusercontent.com/20962517/31642647-55a71b80-b32f-11e7-87dd-693d2a3982f9.png">
 <img width="250" src="https://user-images.githubusercontent.com/20962517/31644125-c4a60124-b337-11e7-8053-68bd320033bd.png">
 
-Images after the above recommendations: 
+Images after the above user recommendations: 
 
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22851244_703437403199569_1789537295_o.png?oh=f7420b5d4c9b93166ebfab081b676a79&oe=59F5AB97">
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22883782_703437399866236_1809307228_o.png?oh=e09cdd6818ed248d3bab593c5e19cb65&oe=59F4D169">
