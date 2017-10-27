@@ -81,7 +81,7 @@ The changes made to these screens were to make them scrollable, allowing more in
 
 Our Pre-Game Lobby Screen was similar to our player profiles in that the first iteration wasn't mobile friendly and didn't suit our theme. Another criticism we received on this design was that the background was too bold and made for an cluttered and awkward viewing experience. Other than that users found the design to be both simple and intuitive, which was the goal. Below are the initial iterations of these screens
 
-<img width="250" src="https://user-images.githubusercontent.com/20804673/31068323-d40ac648-a79a-11e7-934d-96580d5a3b9f.png">
+<img width="400" src="https://user-images.githubusercontent.com/20804673/31068323-d40ac648-a79a-11e7-934d-96580d5a3b9f.png">
 
 Images after the above user recommendations: 
 
