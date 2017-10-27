@@ -51,15 +51,19 @@ After another round of user testing with these new icons, we found that users fo
 ### Arena and Event Scheduling Screens (https://github.com/deco3500-2017/HoopsFinder/issues/3)
   
 After the first round of user testing on the arena and event scheduling screens, it was clear that users wished for there to be a general change to the theme and layout of these screens are they found the overall layout and colouring scheme to be a little chaotic and uninformative. One suggestion was to make the screens longer and scrollable so that more information could be put onto both the arena and event scheduling screens. Below are the initial iterations of these screens:
+
 <img width="250" src="https://user-images.githubusercontent.com/20962517/31644162-fe8c2238-b337-11e7-8483-384540f8f434.png">
 <img width="250" src="https://user-images.githubusercontent.com/20962517/31642647-55a71b80-b32f-11e7-87dd-693d2a3982f9.png">
 <img width="250" src="https://user-images.githubusercontent.com/20962517/31644125-c4a60124-b337-11e7-8053-68bd320033bd.png">
 
 Images after the above recommendations: 
+
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22851244_703437403199569_1789537295_o.png?oh=f7420b5d4c9b93166ebfab081b676a79&oe=59F5AB97">
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22883782_703437399866236_1809307228_o.png?oh=e09cdd6818ed248d3bab593c5e19cb65&oe=59F4D169">
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22882295_703437396532903_466400729_o.png?oh=54951efa031ad15eaf56e34177d65883&oe=59F4BA67">
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22882421_703437386532904_1483477931_o.png?oh=375acf6e23416a9c97cf23ac37aec94d&oe=59F477E1">
+
+The changes made to these screens were to make them scrollable, allowing more information to be displayed on the screens. We also made the scheduling screens more informative and intuitive by incorporating this new functional design. We also added a review section to the arena screens so that users could provide a detailed review of the arena without allowing the description to potentially be negatively altered. In future, the goal would be for this aspect to be curated by administrators before being accepted as the new arena description. 
 
 ### Pre-Game Lobby Screen (https://github.com/deco3500-2017/HoopsFinder/issues/5)  
 (Add photos and little blurb about the decisions we made here)  
