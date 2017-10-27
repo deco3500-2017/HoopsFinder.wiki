@@ -3,8 +3,9 @@
 
 We as individuals decided to focus on the topic of active communities and banded together on the likeness of our initial ideas and established a group. With the basic concept being that, if you are a basketball player and want to find a quick and casual game of ‘pickup’, where do you go to find out where people are playing? Pickup basketball is when someone goes to a court and ‘picks up’ a casual game with players already there. (This is usually played 3 on 3) . 
 
-**ACADEMIC/ONLINE RESEARCH **
+**ACADEMIC & ONLINE RESEARCH**
 ***
+
 
  After conducting a quick search online it was abundantly clear to see that other apps existed out there with similar or almost exactly the same idea as us. Since we were facing an issue at the time, that being how would one exactly secure a venue to play in, we decided to take some inspiration from the already existing apps out there. In Australia however, there is currently no app which tries to solve the issue of pick up sport , so there is currently no way to find out where pickup games are being played and where the other basketballers are playing at that moment. 
 
