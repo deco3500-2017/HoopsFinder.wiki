@@ -48,11 +48,13 @@ After another round of user testing with these new icons, we found that users fo
 ### Player Profiles (https://github.com/deco3500-2017/HoopsFinder/issues/2)  
 
 Before:
+
 <img width="250" src="https://user-images.githubusercontent.com/20631095/31661776-449a44de-b37f-11e7-8eea-e59f87aca9fc.JPG">
 <img width="250" src="https://user-images.githubusercontent.com/20631095/31661783-4d5b9f8c-b37f-11e7-9dbd-4a4cde739f73.JPG">
 <img width="250" src="https://user-images.githubusercontent.com/20631095/31661791-530b6868-b37f-11e7-9888-bafe57841bf0.JPG">
 
 After:
+
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22906493_703450973198212_1428191795_o.png?oh=f97a4398b9225d591eed94ddecf9cb6d&oe=59F58D70">
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22879252_703450969864879_1808046218_o.png?oh=8e4ff0a746a2ecf64a3169df088b266c&oe=59F57C58">
  
@@ -76,9 +78,11 @@ The changes made to these screens were to make them scrollable, allowing more in
 ### Pre-Game Lobby Screen (https://github.com/deco3500-2017/HoopsFinder/issues/5)  
 
 Before:
+
 <img width="250" src="https://user-images.githubusercontent.com/20804673/31068323-d40ac648-a79a-11e7-934d-96580d5a3b9f.png">
 
 After:
+
 <img width="250" src="https://scontent-syd2-1.xx.fbcdn.net/v/t35.0-12/22906271_703452389864737_430179988_o.png?oh=374d7de489c020ff0cd91e3c8d22421a&oe=59F59C88">
 
 
